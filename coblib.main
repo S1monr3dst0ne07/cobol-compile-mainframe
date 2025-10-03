@@ -1,0 +1,7 @@
+       IDENTIFICATION DIVISION.                                         00000100
+       PROGRAM-ID. 'TEST1'.                                             00000200
+       ENVIRONMENT DIVISION.                                            00000301
+       DATA DIVISION.                                                   00000400
+       PROCEDURE DIVISION.                                              00000500
+           DISPLAY 'HELLO WORLD'.                                       00000600
+           STOP RUN.                                                    00000700

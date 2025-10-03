@@ -1,0 +1,13 @@
+//HERC01R JOB (RUN),                                                    00000100
+//            'RUN TEST1',                                              00000200
+//            CLASS=A,                                                  00000300
+//            MSGCLASS=H,                                               00000400
+//            MSGLEVEL=(1,1)                                            00000500
+//RUN EXEC PGM=MAIN                                                     00000600
+//STEPLIB  DD DSN=HERC01.TEST1.LOADLIB,DISP=SHR                         00000700
+//SYSOUT   DD DSN=HERC01.TEST1.OUTPUT,                                  00000803
+// DISP=(NEW,CATLG,DELETE),                                             00000902
+// SPACE=(CYL,(5,1)),                                                   00001002
+// UNIT=SYSDA,                                                          00001104
+// DCB=(RECFM=FB)                                                       00001206
+//SYSPRINT DD SYSOUT=H                                                  00001303

@@ -1,0 +1,11 @@
+//HERC01C JOB (COMPILE),                                                00000100
+//            'COMPILE TEST1',                                          00000203
+//            CLASS=A,                                                  00000300
+//            MSGCLASS=H,                                               00000400
+//            MSGLEVEL=(1,1)                                            00000500
+//COMPILE EXEC COBUCLG                                                  00000600
+//COB.SYSIN    DD DSN=HERC01.TEST1.COBLIB(MAIN),DISP=SHR                00000700
+//LKED.SYSLMOD DD DSN=HERC01.TEST1.LOADLIB(MAIN),DISP=SHR               00000800
+//LKED.SYSLIB  DD DSN=SYS1.COBLIB,DISP=SHR                              00000900
+//             DD DSN=SYS1.LINKLIB,DISP=SHR                             00001000
+//SYSPRINT     DD SYSOUT=A                                              00001100
